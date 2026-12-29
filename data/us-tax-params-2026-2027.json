@@ -1,0 +1,504 @@
+{
+  "publisher": "SoloTakeHome",
+  "url": "https://solotakehome.com",
+  "methodologyUrl": "https://solotakehome.com/methodology/",
+  "disclaimer": "For educational and estimation purposes only; not licensed US CPA, tax, or legal advice. Verify final filings with a qualified tax professional.",
+  "license": "Public US federal statutory figures (IRS Rev. Proc. 2025-32, Rev. Proc. 2026-35, SSA, OBBBA, SECURE 2.0)",
+  "lastVerified": "2026-12-29",
+  "supportedTaxYears": [
+    2026,
+    2027
+  ],
+  "federal": {
+    "2026": {
+      "year": 2026,
+      "lastVerified": "2026-12-28",
+      "sources": {
+        "irsInflation": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026",
+        "ssaWageBase": "https://www.ssa.gov/oact/cola/cbb.html",
+        "irsRetirement": "https://www.irs.gov/retirement-plans/one-participant-401k-plans",
+        "qbiReference": "https://www.irs.gov/newsroom/qualified-business-income-deduction"
+      },
+      "socialSecurityWageBase": 184500,
+      "socialSecurityRateEmployee": 0.062,
+      "socialSecurityRateSelfEmployed": 0.124,
+      "maxSocialSecurityTaxEmployee": 11439,
+      "maxSocialSecurityTaxSelfEmployed": 22878,
+      "medicareRateEmployee": 0.0145,
+      "medicareRateSelfEmployed": 0.029,
+      "additionalMedicareRate": 0.009,
+      "additionalMedicareThreshold": {
+        "single": 200000,
+        "mfj": 250000,
+        "hoh": 200000,
+        "mfs": 125000
+      },
+      "scheduleSeNetEarningsMultiplier": 0.9235,
+      "futaRateEffective": 0.006,
+      "futaWageBase": 7000,
+      "standardDeduction": {
+        "single": 16100,
+        "mfj": 32200,
+        "hoh": 24150,
+        "mfs": 16100
+      },
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.1,
+            "min": 0,
+            "max": 12400
+          },
+          {
+            "rate": 0.12,
+            "min": 12400,
+            "max": 50400
+          },
+          {
+            "rate": 0.22,
+            "min": 50400,
+            "max": 105700
+          },
+          {
+            "rate": 0.24,
+            "min": 105700,
+            "max": 201775
+          },
+          {
+            "rate": 0.32,
+            "min": 201775,
+            "max": 256225
+          },
+          {
+            "rate": 0.35,
+            "min": 256225,
+            "max": 640600
+          },
+          {
+            "rate": 0.37,
+            "min": 640600,
+            "max": null
+          }
+        ],
+        "mfj": [
+          {
+            "rate": 0.1,
+            "min": 0,
+            "max": 24800
+          },
+          {
+            "rate": 0.12,
+            "min": 24800,
+            "max": 100800
+          },
+          {
+            "rate": 0.22,
+            "min": 100800,
+            "max": 211400
+          },
+          {
+            "rate": 0.24,
+            "min": 211400,
+            "max": 403550
+          },
+          {
+            "rate": 0.32,
+            "min": 403550,
+            "max": 512450
+          },
+          {
+            "rate": 0.35,
+            "min": 512450,
+            "max": 768700
+          },
+          {
+            "rate": 0.37,
+            "min": 768700,
+            "max": null
+          }
+        ],
+        "hoh": [
+          {
+            "rate": 0.1,
+            "min": 0,
+            "max": 17700
+          },
+          {
+            "rate": 0.12,
+            "min": 17700,
+            "max": 67450
+          },
+          {
+            "rate": 0.22,
+            "min": 67450,
+            "max": 105700
+          },
+          {
+            "rate": 0.24,
+            "min": 105700,
+            "max": 201750
+          },
+          {
+            "rate": 0.32,
+            "min": 201750,
+            "max": 256200
+          },
+          {
+            "rate": 0.35,
+            "min": 256200,
+            "max": 640600
+          },
+          {
+            "rate": 0.37,
+            "min": 640600,
+            "max": null
+          }
+        ],
+        "mfs": [
+          {
+            "rate": 0.1,
+            "min": 0,
+            "max": 12400
+          },
+          {
+            "rate": 0.12,
+            "min": 12400,
+            "max": 50400
+          },
+          {
+            "rate": 0.22,
+            "min": 50400,
+            "max": 105700
+          },
+          {
+            "rate": 0.24,
+            "min": 105700,
+            "max": 201775
+          },
+          {
+            "rate": 0.32,
+            "min": 201775,
+            "max": 256225
+          },
+          {
+            "rate": 0.35,
+            "min": 256225,
+            "max": 384350
+          },
+          {
+            "rate": 0.37,
+            "min": 384350,
+            "max": null
+          }
+        ]
+      },
+      "qbi": {
+        "rate": 0.2,
+        "phaseIn": {
+          "single": {
+            "threshold": 201750,
+            "phaseInEnd": 276750,
+            "range": 75000
+          },
+          "mfj": {
+            "threshold": 403500,
+            "phaseInEnd": 553500,
+            "range": 150000
+          },
+          "hoh": {
+            "threshold": 201750,
+            "phaseInEnd": 276750,
+            "range": 75000
+          },
+          "mfs": {
+            "threshold": 201775,
+            "phaseInEnd": 276775,
+            "range": 75000
+          }
+        },
+        "activeMinQbiRequirement": 1000,
+        "activeMinDeductionFloor": 400
+      },
+      "retirement": {
+        "solo401kEmployeeDeferral": 24500,
+        "catchUpAge50Plus": 8000,
+        "superCatchUpAge60To63": 11250,
+        "section415cDefinedContributionCap": 72000,
+        "section401a17CompensationCap": 360000,
+        "sepIraRateOnW2": 0.25,
+        "sepIraEffectiveRateOnNetSe": 0.2
+      },
+      "section179Limit": 2560000,
+      "form1099NecThreshold": 2000,
+      "homeOfficeSimplifiedRatePerSqFt": 5,
+      "homeOfficeSimplifiedMaxSqFt": 300,
+      "quarterlyDueDates": [
+        {
+          "quarter": "Q1",
+          "periodLabel": "Jan 1 – Mar 31, 2026",
+          "dueDate": "2026-04-15"
+        },
+        {
+          "quarter": "Q2",
+          "periodLabel": "Apr 1 – May 31, 2026",
+          "dueDate": "2026-06-15"
+        },
+        {
+          "quarter": "Q3",
+          "periodLabel": "Jun 1 – Aug 31, 2026",
+          "dueDate": "2026-09-15"
+        },
+        {
+          "quarter": "Q4",
+          "periodLabel": "Sep 1 – Dec 31, 2026",
+          "dueDate": "2027-01-15"
+        }
+      ]
+    },
+    "2027": {
+      "year": 2027,
+      "lastVerified": "2026-12-28",
+      "sources": {
+        "irsInflation": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+        "ssaWageBase": "https://www.ssa.gov/oact/cola/cbb.html",
+        "irsRetirement": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+        "qbiReference": "https://taxfoundation.org/data/all/federal/2027-tax-brackets/"
+      },
+      "socialSecurityWageBase": 192300,
+      "socialSecurityRateEmployee": 0.062,
+      "socialSecurityRateSelfEmployed": 0.124,
+      "maxSocialSecurityTaxEmployee": 11922.6,
+      "maxSocialSecurityTaxSelfEmployed": 23845.2,
+      "medicareRateEmployee": 0.0145,
+      "medicareRateSelfEmployed": 0.029,
+      "additionalMedicareRate": 0.009,
+      "additionalMedicareThreshold": {
+        "single": 200000,
+        "mfj": 250000,
+        "hoh": 200000,
+        "mfs": 125000
+      },
+      "scheduleSeNetEarningsMultiplier": 0.9235,
+      "futaRateEffective": 0.006,
+      "futaWageBase": 7000,
+      "standardDeduction": {
+        "single": 16600,
+        "mfj": 33200,
+        "hoh": 24925,
+        "mfs": 16600
+      },
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.1,
+            "min": 0,
+            "max": 12800
+          },
+          {
+            "rate": 0.12,
+            "min": 12800,
+            "max": 52025
+          },
+          {
+            "rate": 0.22,
+            "min": 52025,
+            "max": 109125
+          },
+          {
+            "rate": 0.24,
+            "min": 109125,
+            "max": 208325
+          },
+          {
+            "rate": 0.32,
+            "min": 208325,
+            "max": 264550
+          },
+          {
+            "rate": 0.35,
+            "min": 264550,
+            "max": 661375
+          },
+          {
+            "rate": 0.37,
+            "min": 661375,
+            "max": null
+          }
+        ],
+        "mfj": [
+          {
+            "rate": 0.1,
+            "min": 0,
+            "max": 25600
+          },
+          {
+            "rate": 0.12,
+            "min": 25600,
+            "max": 104050
+          },
+          {
+            "rate": 0.22,
+            "min": 104050,
+            "max": 218250
+          },
+          {
+            "rate": 0.24,
+            "min": 218250,
+            "max": 416650
+          },
+          {
+            "rate": 0.32,
+            "min": 416650,
+            "max": 529100
+          },
+          {
+            "rate": 0.35,
+            "min": 529100,
+            "max": 793650
+          },
+          {
+            "rate": 0.37,
+            "min": 793650,
+            "max": null
+          }
+        ],
+        "hoh": [
+          {
+            "rate": 0.1,
+            "min": 0,
+            "max": 18250
+          },
+          {
+            "rate": 0.12,
+            "min": 18250,
+            "max": 69650
+          },
+          {
+            "rate": 0.22,
+            "min": 69650,
+            "max": 109100
+          },
+          {
+            "rate": 0.24,
+            "min": 109100,
+            "max": 208300
+          },
+          {
+            "rate": 0.32,
+            "min": 208300,
+            "max": 264550
+          },
+          {
+            "rate": 0.35,
+            "min": 264550,
+            "max": 661350
+          },
+          {
+            "rate": 0.37,
+            "min": 661350,
+            "max": null
+          }
+        ],
+        "mfs": [
+          {
+            "rate": 0.1,
+            "min": 0,
+            "max": 12800
+          },
+          {
+            "rate": 0.12,
+            "min": 12800,
+            "max": 52025
+          },
+          {
+            "rate": 0.22,
+            "min": 52025,
+            "max": 109125
+          },
+          {
+            "rate": 0.24,
+            "min": 109125,
+            "max": 208325
+          },
+          {
+            "rate": 0.32,
+            "min": 208325,
+            "max": 264550
+          },
+          {
+            "rate": 0.35,
+            "min": 264550,
+            "max": 396825
+          },
+          {
+            "rate": 0.37,
+            "min": 396825,
+            "max": null
+          }
+        ]
+      },
+      "qbi": {
+        "rate": 0.2,
+        "phaseIn": {
+          "single": {
+            "threshold": 208300,
+            "phaseInEnd": 283300,
+            "range": 75000
+          },
+          "mfj": {
+            "threshold": 416600,
+            "phaseInEnd": 566600,
+            "range": 150000
+          },
+          "hoh": {
+            "threshold": 208300,
+            "phaseInEnd": 283300,
+            "range": 75000
+          },
+          "mfs": {
+            "threshold": 208325,
+            "phaseInEnd": 283325,
+            "range": 75000
+          }
+        },
+        "activeMinQbiRequirement": 1030,
+        "activeMinDeductionFloor": 415
+      },
+      "retirement": {
+        "solo401kEmployeeDeferral": 25500,
+        "catchUpAge50Plus": 8500,
+        "superCatchUpAge60To63": 11750,
+        "section415cDefinedContributionCap": 75000,
+        "section401a17CompensationCap": 375000,
+        "sepIraRateOnW2": 0.25,
+        "sepIraEffectiveRateOnNetSe": 0.2
+      },
+      "section179Limit": 2640000,
+      "form1099NecThreshold": 2000,
+      "homeOfficeSimplifiedRatePerSqFt": 5,
+      "homeOfficeSimplifiedMaxSqFt": 300,
+      "quarterlyDueDates": [
+        {
+          "quarter": "Q1",
+          "periodLabel": "Jan 1 – Mar 31, 2027",
+          "dueDate": "2027-04-15"
+        },
+        {
+          "quarter": "Q2",
+          "periodLabel": "Apr 1 – May 31, 2027",
+          "dueDate": "2027-06-15"
+        },
+        {
+          "quarter": "Q3",
+          "periodLabel": "Jun 1 – Aug 31, 2027",
+          "dueDate": "2027-09-15"
+        },
+        {
+          "quarter": "Q4",
+          "periodLabel": "Sep 1 – Dec 31, 2027",
+          "dueDate": "2028-01-18"
+        }
+      ]
+    }
+  }
+}
