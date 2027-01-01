@@ -474,7 +474,7 @@
         "sepIraEffectiveRateOnNetSe": 0.2
       },
       "section179Limit": 2640000,
-      "form1099NecThreshold": 2000,
+      "form1099NecThreshold": 2100,
       "homeOfficeSimplifiedRatePerSqFt": 5,
       "homeOfficeSimplifiedMaxSqFt": 300,
       "quarterlyDueDates": [

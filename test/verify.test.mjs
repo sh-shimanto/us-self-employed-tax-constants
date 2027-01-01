@@ -26,7 +26,6 @@ for (const year of [2026, 2027]) {
       Number((p.socialSecurityWageBase * p.socialSecurityRateSelfEmployed).toFixed(2)),
       p.maxSocialSecurityTaxSelfEmployed
     );
-    assert.equal(p.form1099NecThreshold, 2000);
     assert.ok(p.sources.irsInflation.startsWith('https://www.irs.gov/'));
     assert.ok(p.sources.ssaWageBase.startsWith('https://www.ssa.gov/'));
   });
@@ -61,6 +60,10 @@ test('verified 2026 vs. 2027 statutory anchor constants match primary IRS & SSA 
   assert.equal(p26.qbi.phaseIn.single.threshold, 201_750);
   assert.equal(p27.qbi.phaseIn.single.threshold, 208_300);
   assert.equal(p27.qbi.activeMinDeductionFloor, 415);
+
+  // IRC §6041(a): OBBBA for 2026 payments; IRS Rev. Proc. 2026-35 §4.52 for 2027 payments
+  assert.equal(p26.form1099NecThreshold, 2_000);
+  assert.equal(p27.form1099NecThreshold, 2_100);
 
   assert.equal(p26.retirement.solo401kEmployeeDeferral, 24_500);
   assert.equal(p27.retirement.solo401kEmployeeDeferral, 25_500);

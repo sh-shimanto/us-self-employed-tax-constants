@@ -1,6 +1,6 @@
 {
   "name": "us-self-employed-tax-constants",
-  "version": "2027.1.0",
+  "version": "2027.1.1",
   "description": "Primary-source verified 2026 & 2027 US federal tax constants for 1099 freelancers, Solo LLCs, and 1-person S-Corps (IRS Rev. Proc. 2025-32, Rev. Proc. 2026-35, SSA, OBBBA, SECURE 2.0).",
   "type": "module",
   "license": "MIT",
