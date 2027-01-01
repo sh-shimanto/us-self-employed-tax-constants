@@ -25,7 +25,7 @@ Maintained by **[SoloTakeHome](https://solotakehome.com)** — open-source mirro
 | **Section 415(c) Defined Contribution Cap** | $72,000 | $75,000 | IRS (Solo 401(k) / SEP IRA) |
 | **Section 401(a)(17) Max Compensation Cap** | $360,000 | $375,000 | IRS |
 | **Section 179 Expensing Limit** | $2,560,000 | $2,640,000 | IRS Rev. Proc. 2025-32 & 2026-35 |
-| **Form 1099-NEC / 1099-MISC Threshold** | $2,000 | $2,000 (indexed) | OBBBA (raised from $600) |
+| **Form 1099-NEC / 1099-MISC Threshold** | $2,000 | $2,100 | OBBBA (raised from $600) / Rev. Proc. 2026-35 §4.52 |
 
 ---
 
